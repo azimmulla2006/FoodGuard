@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Adultration Awareness Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Food Adultration Awareness Portal</h1>
+    <p>Know what's in your food, stay safe!</p>
+  </header>
+
+  <!-- Search Section -->
+  <section class="search-section">
+    <input type="text" id="search" placeholder="Search food (Milk, Honey, Sugar...)">
+    <div id="suggestions" class="suggestions"></div>
+    <button id="searchBtn">Search</button>
+  </section>
+
+  <!-- Quick Access Cards -->
+  <section class="cards">
+    <div class="card" onclick="showFood('milk')">Milk</div>
+    <div class="card" onclick="showFood('honey')">Honey</div>
+    <div class="card" onclick="showFood('sugar')">Sugar</div>
+    <div class="card" onclick="showFood('turmeric')">Turmeric</div>
+    <div class="card" onclick="showFood('coffee')">Coffee</div>
+    <div class="card" onclick="showFood('tea')">Tea</div>
+  </section>
+
+  <!-- Accordion Section -->
+  <section class="accordion-section">
+    <button class="accordion">Health Impacts of Food Adulteration</button>
+    <div class="panel">
+      <ul>
+        <li>Causes stomach disorders like diarrhea and vomiting.</li>
+        <li>Leads to food poisoning and digestive problems.</li>
+        <li>Weakens the immune system.</li>
+        <li>May damage kidneys and liver.</li>
+        <li>Artificial colors affect children's mental health.</li>
+        <li>Some adulterants are cancer-causing.</li>
+        <li>Leads to hormonal imbalance.</li>
+        <li>Weakens bones and muscles.</li>
+        <li>Triggers respiratory issues from adulterated spices.</li>
+        <li>Overall reduction in life expectancy.</li>
+      </ul>
+    </div>
+
+    <button class="accordion">Legal Framework Against Food Adulteration</button>
+    <div class="panel">
+      <ul>
+        <li><strong>Food Safety & Standards Act, 2006 (FSSA) – Main law, regulates packaging, labeling, and safety.</strong> regulates food quality.</li>
+        <li><strong>Food Safety and Standards Act, 2006</strong> prohibits adulteration.</li>
+        <li>FSSAI – Authority that implements food safety rules and checks.</li>
+        <li>Indian Penal Code (Sec. 272–276) – Punishment for selling adulterated or harmful food.</li>
+        <li>Essential Commodities Act, 1955 – Stops hoarding and unfair trade of food.</li>
+        <li>Monitoring by state food inspectors.</li>
+        <li>Consumers can file complaints in court.</li>
+        <li>Legal Metrology Act, 2009 – Ensures correct weight & measurement in food packs.</li>
+      </ul>
+    </div>
+  </section>
+  
+  <button class="accordion">Food Safety Tips for Consumers</button>
+    <div class="panel">
+      <ul>
+        <li><strong>Buy from trusted sources – Always purchase from certified shops and branded outlets.</li>
+        <li><strong>Check packaging – Look for FSSAI license number, expiry date, and tamper-proof seals.</li>
+        <li>Avoid suspicious colors – Brightly colored sweets or spices may contain harmful dyes.</li>
+        <li>Read labels carefully – Watch for added chemicals, preservatives, and artificial flavorings.</li>
+        <li>Do quick home tests – Simple methods can reveal water in milk, sugar syrup in honey, or dye in turmeric.</li>
+        <li>Say no to street food of doubtful quality – Especially during summer and monsoon.</li>
+        <li>Spread awareness – Educate family and friends about adulteration risks.</li>
+        <li>Report suspicious food – Use the FSSAI helpline or portal to complain.</li>
+      </ul>
+    </div>
+  </section>
+  
+
+  <!-- Result Section -->
+  <section id="result-section"></section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Developed by <strong>Azim M.</strong> & <strong>Shriram K.</strong> & <strong>Sarthak M.</strong> & <strong>Abhishek k.</strong></p>
+  </footer>
+	<p>Guided by Mr Atul Karle
+  <!-- Scripts -->
+  <script src="foodData.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
